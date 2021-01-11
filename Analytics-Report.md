@@ -1,1 +1,1 @@
-Analytics Report: 
+https://github.com/GunaTeja98/PhotoAnalysisFBapp/blob/main/Analytics%20report.pdf
